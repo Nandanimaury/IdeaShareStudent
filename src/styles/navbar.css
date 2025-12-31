@@ -1,0 +1,126 @@
+/* NAVBAR MAIN */
+.navbar {
+  width: 100%;
+  background: #2f50ab;
+  color: white;
+  padding: 16px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+/* LOGO */
+.logo {
+  font-size: 24px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  white-space: nowrap;
+}
+
+/* NAV LINKS */
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: nowrap;
+}
+
+/* NAV LINKS */
+.nav-links a {
+  text-decoration: none;
+  color: white;
+  font-weight: 500;
+  font-size: 16px;
+  transition: 0.2s;
+}
+
+/* BUTTONS */
+.add-btn,
+.logout-btn {
+  padding: 8px 16px;
+  border-radius: 6px;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+  white-space: nowrap;
+  border: none;
+}
+
+.add-btn {
+  background: #08d453;
+}
+.add-btn:hover {
+  background: #16a34a;
+}
+
+.logout-btn {
+  background: #ef4444;
+}
+.logout-btn:hover {
+  background: #dc2626;
+}
+
+/* -----------------------------------
+    RESPONSIVE DESIGN
+------------------------------------*/
+
+/* MOBILE (MAX 768px) */
+@media (max-width: 768px) {
+
+  /* Navbar stacked layout */
+  .navbar {
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;       /* CENTER ALL */
+    text-align: center;
+    gap: 15px;
+    padding: 20px;
+  }
+
+  /* Logo center */
+  .logo {
+    width: 100%;
+    text-align: center;        /* CENTER LOGO */
+    font-size: 22px;
+  }
+
+  /* Navlinks vertical list */
+  .nav-links {
+    flex-direction: column;
+    gap: 12px;
+    width: 100%;
+    align-items: center;       /* CENTER LINKS */
+    justify-content: center;
+    text-align: center;
+  }
+
+  .nav-links a {
+    width: 100%;
+    text-align: center;
+  }
+
+  /* Buttons full width */
+  .add-btn,
+  .logout-btn {
+    width: 100%;               /* FULL WIDTH BUTTONS */
+    max-width: 300px;          /* Clean size on mobile */
+    text-align: center;
+    padding: 12px;
+    font-size: 16px;
+  }
+}
+
+/* EXTRA SMALL (MAX 480px) */
+@media (max-width: 480px) {
+  .logo {
+    font-size: 20px;
+  }
+
+  .nav-links a {
+    font-size: 15px;
+  }
+}

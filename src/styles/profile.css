@@ -1,0 +1,138 @@
+.profile-page {
+  width: 100%;
+  min-height: auto; 
+  background: #f5f7fa;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start; 
+  padding: 20px 0; 
+  box-sizing: border-box;
+}
+
+.profile-card {
+  width: 90%;
+  max-width: 550px;
+  background: white;
+  padding: 25px;
+  border-radius: 18px;
+  box-shadow: 0 6px 22px rgba(0,0,0,0.1);
+  text-align: center;
+  animation: fadeIn 0.4s ease;
+  margin-bottom: 10px; 
+  margin-bottom: 20px;
+}
+
+.back-wrapper {
+  width: 100%;
+  display: flex;
+  justify-content: flex-start;
+  padding-left: 20px;
+  margin-top: 20px;
+  margin-bottom: 15px; 
+}
+
+
+.back {
+  padding: 8px 15px;
+  background: #333;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+} 
+
+.back:hover {
+  background: black;
+}
+
+.profile-card h1 {
+  color: #003366;
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+.profile-img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  border: 3px solid #e0e0e0;
+  margin-bottom: 10px;
+}
+
+.profile-date {
+  color: #777;
+  margin-bottom: 15px;
+  font-size: 15px;
+}
+
+.profile-info p {
+  font-size: 18px;
+  margin: 10px 0;
+  color: #222;
+}
+
+.profile-info strong {
+  color: #003366;
+}
+
+.profile-motivation {
+  font-size: 18px;
+  font-style: italic;
+  margin-top: 10px;
+  color: #444;
+}
+
+.profile-error {
+  color: red;
+  font-size: 18px;
+  font-weight: bold;
+  margin-top: 15px;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to   { opacity: 1; transform: translateY(0px); }
+}
+
+@media (max-width: 600px) {
+  .profile-card {
+    width: 95%;
+    padding: 25px;
+  }
+
+  .profile-card h1 {
+    font-size: 24px;
+  }
+
+  .profile-img {
+    width: 90px;
+    height: 90px;
+  }
+
+  .profile-page {
+    padding: 15px;
+    margin-bottom: 10px;
+  }
+}
+@media (max-width: 600px) {
+  .profile-page {
+    padding: 15px 10px;
+  }
+
+  .profile-card {
+    width: 95%;
+    padding: 20px;
+    margin-bottom: 5px;
+  }
+
+  .profile-card h1 {
+    font-size: 22px;
+  }
+
+  .profile-img {
+    width: 80px;
+    height: 80px;
+  }
+}
+
